@@ -6,6 +6,7 @@ import { Timeline } from "@/components/Timeline";
 import { Scientests } from "@/components/Scientests";
 import { Quiz } from "@/components/Quiz";
 import EyesEmbed from "@/components/EyesEmbed";
+import ISSExperience from "@/components/ISSExperience";
 
 const Index = () => {
   return (
@@ -98,6 +99,8 @@ const Index = () => {
       <Scientests />
 
       <Quiz />
+
+      <ISSExperience />
 
       <footer className="relative py-12 border-t border-primary/20">
         <div className="container mx-auto px-4 text-center">
