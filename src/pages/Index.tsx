@@ -5,6 +5,7 @@ import MapPlaceholder from "@/components/MapPlaceholder";
 import { Timeline } from "@/components/Timeline";
 import { Scientests } from "@/components/Scientests";
 import { Quiz } from "@/components/Quiz";
+import EyesEmbed from "@/components/EyesEmbed";
 
 const Index = () => {
   return (
@@ -87,10 +88,10 @@ const Index = () => {
           </motion.div>
         </motion.div>
       </section>
-
-      <UptimeCounter />
+      <EyesEmbed />
 
       <MapPlaceholder />
+      <UptimeCounter />
 
       <Timeline />
 
