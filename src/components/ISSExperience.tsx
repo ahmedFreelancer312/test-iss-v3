@@ -6,7 +6,6 @@ import { useState, useEffect } from "react";
 const ISSExperience = () => {
   const [isLoaded, setIsLoaded] = useState(false);
 
-  // Delay for smooth loading effect
   useEffect(() => {
     const timer = setTimeout(() => setIsLoaded(true), 2000);
     return () => clearTimeout(timer);
@@ -29,7 +28,6 @@ const ISSExperience = () => {
       </motion.div>
 
       <div className="relative w-full h-[800px] rounded-2xl overflow-hidden border border-primary/50 shadow-[0_0_40px_rgba(0,200,255,0.3)] bg-black">
-        {/* Starfield Loader */}
         {!isLoaded && (
           <div className="absolute inset-0 flex items-center justify-center bg-black stars-bg z-10">
             <p className="text-white text-xl animate-pulse">
@@ -38,7 +36,6 @@ const ISSExperience = () => {
           </div>
         )}
 
-        {/* Unity Simulation */}
         <iframe
           src="https://www.nasa.gov/wp-content/uploads/static/UnityBuild/index.html"
           allowFullScreen
