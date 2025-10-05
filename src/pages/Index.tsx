@@ -98,9 +98,8 @@ const Index = () => {
 
       <Scientests />
 
-      <Quiz />
-
       <ISSExperience />
+      <Quiz />
 
       <footer className="relative py-12 border-t border-primary/20">
         <div className="container mx-auto px-4 text-center">
