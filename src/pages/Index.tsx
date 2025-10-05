@@ -11,7 +11,6 @@ const Index = () => {
     <div className="relative min-h-screen bg-gradient-cosmic overflow-hidden">
       <StarField />
 
-      {/* Hero Section */}
       <section className="relative min-h-screen flex items-center justify-center">
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent" />
 
@@ -21,7 +20,6 @@ const Index = () => {
           transition={{ duration: 1 }}
           className="container mx-auto px-4 text-center relative z-10"
         >
-          {/* Main Title */}
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -38,7 +36,6 @@ const Index = () => {
               </span>
             </h1>
 
-            {/* Decorative line */}
             <motion.div
               initial={{ width: 0 }}
               animate={{ width: "100%" }}
@@ -47,7 +44,6 @@ const Index = () => {
             />
           </motion.div>
 
-          {/* Subtitle */}
           <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -61,7 +57,6 @@ const Index = () => {
             </span>
           </motion.p>
 
-          {/* Floating satellite decoration */}
           <motion.div
             animate={{
               y: [0, -20, 0],
@@ -77,7 +72,6 @@ const Index = () => {
             🛰️
           </motion.div>
 
-          {/* Scroll indicator */}
           <motion.div
             animate={{ y: [0, 10, 0] }}
             transition={{ duration: 2, repeat: Infinity }}
@@ -94,21 +88,16 @@ const Index = () => {
         </motion.div>
       </section>
 
-      {/* Uptime Counter */}
       <UptimeCounter />
 
-      {/* Map Placeholder */}
       <MapPlaceholder />
 
-      {/* Timeline */}
       <Timeline />
 
       <Scientests />
 
-      {/* Quiz */}
       <Quiz />
 
-      {/* Footer */}
       <footer className="relative py-12 border-t border-primary/20">
         <div className="container mx-auto px-4 text-center">
           <motion.p

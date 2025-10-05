@@ -9,10 +9,10 @@ interface Question {
   options: string[];
   correctAnswer: number;
   explanation: string;
-  learnMoreLink?: string; // optional general link
+  learnMoreLink?: string; 
 }
 
-// دالة لمزج مصفوفة عشوائياً
+
 const shuffleArray = <T,>(array: T[]): T[] => {
   return [...array].sort(() => Math.random() - 0.5);
 };
@@ -25,8 +25,8 @@ interface ShuffledQuestion {
   learnMoreLink?: string;
 }
 
-// أصوات الإجابة الصحيحة والخاطئة
-const correctSound = new Audio("sounds/correct.mp3"); // ضع ملف الصوت داخل public/sounds
+
+const correctSound = new Audio("/sounds/correct.mp3"); 
 const wrongSound = new Audio("/sounds/wrong.mp3");
 
 const quizData: Question[] = [
@@ -215,7 +215,6 @@ const quizData: Question[] = [
     learnMoreLink:
       "https://www.satellitetoday.com/opinion/2021/04/21/why-global-collaboration-not-competition-is-the-future-of-the-space-industry/n",
   },
-  // أضف باقي الأسئلة كما قبل مع learnMoreLink لكل سؤال
 ];
 
 export const Quiz = () => {
@@ -337,7 +336,6 @@ export const Quiz = () => {
                 >
                   <Card className="bg-card/80 backdrop-blur border-primary/30 shadow-card-space">
                     <div className="p-6 md:p-8">
-                      {/* Progress */}
                       <div className="mb-6">
                         <div className="flex justify-between text-sm text-muted-foreground mb-2">
                           <span>
@@ -350,12 +348,10 @@ export const Quiz = () => {
                         </div>
                       </div>
 
-                      {/* Question */}
                       <h3 className="text-xl md:text-2xl font-bold mb-6 text-foreground">
                         {currentQuestion.question}
                       </h3>
 
-                      {/* Options */}
                       <div className="space-y-3 mb-6">
                         {currentQuestion.options.map((option, index) => {
                           const isSelected = selectedAnswer === index;
@@ -400,7 +396,6 @@ export const Quiz = () => {
                         })}
                       </div>
 
-                      {/* Explanation */}
                       <AnimatePresence>
                         {showResult && (
                           <motion.div
@@ -416,7 +411,6 @@ export const Quiz = () => {
                         )}
                       </AnimatePresence>
 
-                      {/* Learn More Options */}
                       {showLearnMoreOptions &&
                         currentQuestion.learnMoreLink && (
                           <motion.div
@@ -449,7 +443,6 @@ export const Quiz = () => {
                           </motion.div>
                         )}
 
-                      {/* Next Button */}
                       {showResult && (
                         <motion.div
                           initial={{ opacity: 0, y: 10 }}

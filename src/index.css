@@ -3,9 +3,6 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
 
 @layer base {
   :root {
@@ -39,13 +36,11 @@ All colors MUST be HSL.
 
     --radius: 0.75rem;
 
-    /* Space theme custom tokens */
     --space-glow: 190 95% 55%;
     --nebula: 270 80% 60%;
     --deep-space: 220 40% 3%;
     --star-field: 220 30% 12%;
 
-    /* Gradients */
     --gradient-cosmic: linear-gradient(
       135deg,
       hsl(220 40% 5%),
@@ -59,7 +54,6 @@ All colors MUST be HSL.
       transparent
     );
 
-    /* Shadows */
     --shadow-glow: 0 0 30px hsl(190 95% 55% / 0.4),
       0 0 60px hsl(190 95% 55% / 0.2);
     --shadow-glow-purple: 0 0 30px hsl(270 80% 60% / 0.4),
@@ -67,6 +61,7 @@ All colors MUST be HSL.
     --shadow-card: 0 8px 32px hsl(220 40% 3% / 0.5);
   }
 }
+
 
 @layer base {
   * {
