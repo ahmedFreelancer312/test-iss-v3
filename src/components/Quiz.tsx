@@ -9,9 +9,8 @@ interface Question {
   options: string[];
   correctAnswer: number;
   explanation: string;
-  learnMoreLink?: string; 
+  learnMoreLink?: string;
 }
-
 
 const shuffleArray = <T,>(array: T[]): T[] => {
   return [...array].sort(() => Math.random() - 0.5);
@@ -25,8 +24,7 @@ interface ShuffledQuestion {
   learnMoreLink?: string;
 }
 
-
-const correctSound = new Audio("/sounds/correct.mp3"); 
+const correctSound = new Audio("/sounds/correct.mp3");
 const wrongSound = new Audio("/sounds/wrong.mp3");
 
 const quizData: Question[] = [
@@ -40,11 +38,12 @@ const quizData: Question[] = [
     ],
     correctAnswer: 0,
     explanation: "The design phase of the ISS started in 1984 until 1993.",
-    learnMoreLink: "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/Building_the_International_Space_Station2",
+    learnMoreLink:
+      "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/International_Space_Station/Building_the_International_Space_Station2",
   },
   {
     question: "When was the International Space Station launched into orbit?",
-    options: ["1680", "1988", "1990", "1995"],
+    options: ["1680", "1998", "1990", "1995"],
     correctAnswer: 1,
     explanation:
       "the first module of the ISS, called Zarya, was launched by Russia in November 1998. This marked the official start of ISS construction in orbit.",
@@ -149,8 +148,7 @@ const quizData: Question[] = [
     correctAnswer: 2,
     explanation:
       "The redesign of the ISS took place in 1993 when Russia officially joined the program.",
-    learnMoreLink:
-      "https://www.russianspaceweb.com/iss.html",
+    learnMoreLink: "https://www.russianspaceweb.com/iss.html",
   },
   {
     question: "How many phases was the ISS Agreement made to proceed in?",
@@ -172,12 +170,16 @@ const quizData: Question[] = [
   },
   {
     question: "What was Phase 1 of the ISS program called?",
-    options: ["Apollo Program", "Skylab Mission", "NASA–Mir", "SpaceX Collaboration"],
+    options: [
+      "Apollo Program",
+      "Skylab Mission",
+      "NASA–Mir",
+      "SpaceX Collaboration",
+    ],
     correctAnswer: 2,
     explanation:
       " Phase 1, called NASA–Mir, involved cooperation between the U.S. and Russia using the Mir space station.",
-    learnMoreLink:
-      "https://www.nasa.gov/space-shuttle/shuttle-mir/",
+    learnMoreLink: "https://www.nasa.gov/space-shuttle/shuttle-mir/",
   },
   {
     question: "How many Space Shuttle launches went to Mir?",
@@ -198,8 +200,14 @@ const quizData: Question[] = [
       "https://www.youtube.com/live/Ye1uKGKvqwk?si=smuDu3rbvks5JsrX",
   },
   {
-    question: "What were the names of the two new Russian modules added to Mir?",
-    options: ["Soyuz and Progress", "Zvezda and Zarya", "Spektr and Priroda", "Mir-1 and Mir-2"],
+    question:
+      "What were the names of the two new Russian modules added to Mir?",
+    options: [
+      "Soyuz and Progress",
+      "Zvezda and Zarya",
+      "Spektr and Priroda",
+      "Mir-1 and Mir-2",
+    ],
     correctAnswer: 2,
     explanation:
       "The Spektr and Priroda modules were added to Mir to host U.S. experiments and astronauts",
@@ -208,7 +216,12 @@ const quizData: Question[] = [
   },
   {
     question: "All of these are the main goals of the ISS except:",
-    options: ["Scientific research", "Education and STEM majors", "International collaboration", "Isolation and competition between countries"],
+    options: [
+      "Scientific research",
+      "Education and STEM majors",
+      "International collaboration",
+      "Isolation and competition between countries",
+    ],
     correctAnswer: 3,
     explanation:
       "The ISS was built for global cooperation, not isolation or competition",
